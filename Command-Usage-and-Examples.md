@@ -32,23 +32,23 @@ Ergast considers the _"last"_ round to be the last **complete** race weekend. Th
 
 Championship and event schedule related commands.
 
-> #### `/wdc [year]`
+> ### `/wdc [year]`
 
 View Driver Championship standings.
 
-> #### `/wcc [year]`
+> ### `/wcc [year]`
 
 View Constructors Championship standings.
 
-> #### `/grid [year]`
+> ### `/grid [year]`
 
 View all drivers and teams participating in the season.
 
-> #### `/schedule`
+> ### `/schedule`
 
 Get the current season calendar.
 
-> #### `/next`
+> ### `/next`
 
 Info and countdown to the next race weekend.
 
@@ -56,11 +56,11 @@ Info and countdown to the next race weekend.
 
 Driver and session data.
 
-> #### `/results [year] [round] [session]`
+> ### `/results [year] [round] [session]`
 
 View results classification for the session. Defaults to latest race results with no parameters.
 
-> #### `/pitstops [year] [round] [filter] [driver]`
+> ### `/pitstops [year] [round] [filter] [driver]`
 
 View pitstop data. By default this shows the fastest pitstop for each driver. Results can be refined by specifying a driver and/or filter. Data unavailable for seasons before 2018.
 
@@ -70,19 +70,19 @@ Filters:
 - Best: Show only the fastest stop of the race or from the specified driver's stops
 - Worst: As above, but for the slowest stop.
 
-> #### `/laptimes [year] [round] [tyre]`
+> ### `/laptimes [year] [round] [tyre]`
 
 View the fastest lap times for each driver in the race. Based on valid PB laps for each driver. Only seasons >=2018.
 
 Select a `tyre` from the available choices to get the fastest laps on a specific compound.
 
-> #### `/sectors [year] [round] [tyre]`
+> ### `/sectors [year] [round] [tyre]`
 
 View the fastest sector times and speed trap for each driver. Based on valid quick laps. Optionally filter by `tyre` compound using the menu selection if there is data available.
 
 Only season >= 2018.
 
-> #### `/stints [year] [round]`
+> ### `/stints [year] [round]`
 
 View race tyre stints and laps driven. Optionally refine results to a specific driver.
 
@@ -94,52 +94,52 @@ Commands in this group are prefixed by `/plot <command>` and will output a Disco
 
 🔧 Telemetry data may take some time to process if results have not been cached.
 
-> #### `/plot position [year] [round]`
+> ### `/plot position [year] [round]`
 
 Show a line plot of driver position changes during the race.
 
-> #### `/plot stints [year] [round]`
+> ### `/plot stints [year] [round]`
 
 Show the tyre stints for each driver as a stacked bar chart.
 
-> #### `/plot fastestlaps [year] [round] [session]`
+> ### `/plot fastestlaps [year] [round] [session]`
 
 Compare the delta of each driver's fastest lap as a bar chart.
 
-> #### `/plot track-speed <driver> [year] [round]`
+> ### `/plot track-speed <driver> [year] [round]`
 
 A circuit outline mapped to the driver speed over the lap. Driver is _required_.
 
-> #### `/plot track-sectors <first> <second> [year] [round] [session]`
+> ### `/plot track-sectors <first> <second> [year] [round] [session]`
 
 Compare minisector times between two drivers plotted on track.
 
 Times are currently taken from each drivers' fastest lap so may not be particularly useful if the drivers were on different compounds.
 
-> #### `/plot telemetry <driver1> [driver2] [year] [round] [session]`
+> ### `/plot telemetry <driver1> [driver2] [year] [round] [session]`
 
 View telemetry graphs for Speed, Throttle, Brake, Gears, RPM and DRS for up to 2 drivers on their fastest lap.
 
 At least 1 driver is required.
 
-> #### `/plot gains [year] [round]`
+> ### `/plot gains [year] [round]`
 
 Show the number of positions gained or lost per driver during the race.
 
-> #### `/plot tyre-choice [year] [round] [session]`
+> ### `/plot tyre-choice [year] [round] [session]`
 
 View a pie chart showing distribution of tyre compounds in the session.
 
-> #### `/plot gap <driver1> <driver2> [year] [round]`
+> ### `/plot gap <driver1> <driver2> [year] [round]`
 
 Plot the lap time difference between two drivers accross all laps, excluding pitstops and slow laps.
 Both `first` and `second` must be provided as a driver surname, code or number.
 
-> #### `/plot lap-distribution [year] [round]`
+> ### `/plot lap-distribution [year] [round]`
 
 Plot a violin plot and swarm plot showing the distributions of lap times and tyre compound.
 
-> #### `/plot tyre-performance [year] [round]`
+> ### `/plot tyre-performance [year] [round]`
 
 View a line graph comparing the average performance of each tyre compound over the life of the tyre.
 
