@@ -2,7 +2,7 @@
 
 All commands are implemented as Discord slash commands. Once the commands have synced with your Guild, they can be accessed with `/command-name`.
 
-**Parameters**:
+### **Parameters**:
 
 Some commands take parameters to refine the results, such as to filter to a specific driver. All `year` and `round` parameters are optional and if not specified will default to the most recent race. Commands which include lap data will not work for seasons before 2018.
 
@@ -22,7 +22,7 @@ E.g.
 
 `/results FP1` - year and round default to latest
 
-**Results Availability**
+### **Results Availability**
 
 Data is sourced from [Ergast API](https://ergast.com/mrd/) and official F1 timing data (through [FastF1](https://github.com/theOehrly/Fast-F1)) and is typically updated within a few hours of a session.
 
