@@ -32,25 +32,40 @@ Ergast considers the _"last"_ round to be the last **complete** race weekend. Th
 
 Championship and event schedule related commands.
 
-> ### `/wdc [year]`
+> ### `/wdc [year]` 
 
-View Driver Championship standings.
+View Driver Championship standings. 
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/wdc_2023_11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/wdc_2023_11.png)
+
 
 > ### `/wcc [year]`
 
 View Constructors Championship standings.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/wcc_2023_11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/wcc_2023_11.png)
+
+
 > ### `/grid [year]`
 
 View all drivers and teams participating in the season.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/grid_2023_11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/grid_2023_11.png)
+
+
 > ### `/schedule`
 
-Get the current season calendar.
+Get the current season calendar from F1Calendar.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/schedule.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/schedule.png)
+
 
 > ### `/next`
 
 Info and countdown to the next race weekend.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/next.png" height=200>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/next.png)
+
 
 ## Stats
 
@@ -59,6 +74,9 @@ Driver and session data.
 > ### `/results [year] [round] [session]`
 
 View results classification for the session. Defaults to latest race results with no parameters.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/results_Race_2023_11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/results_Race_2023_11.png)
+
 
 > ### `/pitstops [year] [round] [filter] [driver]`
 
@@ -70,11 +88,17 @@ Filters:
 - Best: Show only the fastest stop of the race or from the specified driver's stops
 - Worst: As above, but for the slowest stop.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/pitstops_2023_11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/pitstops_2023_11.png)
+
+
 > ### `/laptimes [year] [round] [tyre]`
 
 View the fastest lap times for each driver in the race. Based on valid PB laps for each driver. Only seasons >=2018.
 
 Select a `tyre` from the available choices to get the fastest laps on a specific compound.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/laptimes_2023_10.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/laptimes_2023_10.png)
+
 
 > ### `/sectors [year] [round] [tyre]`
 
@@ -82,11 +106,17 @@ View the fastest sector times and speed trap for each driver. Based on valid qui
 
 Only season >= 2018.
 
-> ### `/stints [year] [round]`
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/sectors_tyre_2023_11.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/sectors_tyre_2023_11.png)
+
+
+> ### `/stints [year] [round] [driver]`
 
 View race tyre stints and laps driven. Optionally refine results to a specific driver.
 
 Only seasons >=2018.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/stints.png" width=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/stints.png)
+
 
 ## Visualisations
 
@@ -98,17 +128,29 @@ Commands in this group are prefixed by `/plot <command>` and will output a Disco
 
 Show a line plot of driver position changes during the race.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_pos-2023-11.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_pos-2023-11.png)
+
+
 > ### `/plot stints [year] [round]`
 
 Show the tyre stints for each driver as a stacked bar chart.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_stints-2023-10.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_stints-2023-10.png)
+
 
 > ### `/plot fastestlaps [year] [round] [session]`
 
 Compare the delta of each driver's fastest lap as a bar chart.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_fastlap-Race-2023-12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_fastlap-Race-2023-12.png)
+
+
 > ### `/plot track-speed <driver> [year] [round]`
 
 A circuit outline mapped to the driver speed over the lap. Driver is _required_.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_trackspeed-ALO-2023-12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_trackspeed-ALO-2023-12.png)
+
 
 > ### `/plot track-sectors <first> <second> [year] [round] [session]`
 
@@ -116,32 +158,52 @@ Compare minisector times between two drivers plotted on track.
 
 Times are currently taken from each drivers' fastest lap so may not be particularly useful if the drivers were on different compounds.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_trksectors_2023_12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_trksectors_2023_12.png)
+
+
 > ### `/plot telemetry <driver1> [driver2] [year] [round] [session]`
 
 View telemetry graphs for Speed, Throttle, Brake, Gears, RPM and DRS for up to 2 drivers on their fastest lap.
 
 At least 1 driver is required.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_telemetry_2023_12_LEC-PER.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_telemetry_2023_12_LEC-PER.png)
+
+
 > ### `/plot gains [year] [round]`
 
 Show the number of positions gained or lost per driver during the race.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_poschange-2023-10.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plot_poschange-2023-10.png)
+
+
 > ### `/plot tyre-choice [year] [round] [session]`
 
 View a pie chart showing distribution of tyre compounds in the session.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyrechoice-10-2023.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyrechoice-10-2023.png)
+
 
 > ### `/plot gap <driver1> <driver2> [year] [round]`
 
 Plot the lap time difference between two drivers accross all laps, excluding pitstops and slow laps.
 Both `first` and `second` must be provided as a driver surname, code or number.
 
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_comparelaps-LECHAM-2023-12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_comparelaps-LECHAM-2023-12.png)
+
+
 > ### `/plot lap-distribution [year] [round]`
 
 Plot a violin plot and swarm plot showing the distributions of lap times and tyre compound.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_lapdist-2023-8.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_lapdist-2023-8.png)
+
 
 > ### `/plot tyre-performance [year] [round]`
 
 View a line graph comparing the average performance of each tyre compound over the life of the tyre.
 
 Data is based on quick laps with a threshold of 105%. This means that some compounds may not appear on the graph even if they were used in the race because the times were too slow. Additionally, track conditions, incidents and weather will influence the accuracy of the tyre life metrics.
+
+[<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyreperf-2023-12.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyreperf-2023-12.png)
 
