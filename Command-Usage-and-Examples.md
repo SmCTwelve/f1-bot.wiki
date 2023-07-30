@@ -52,6 +52,10 @@ Get the current season calendar from F1Calendar.
 
 Info and countdown to the next race weekend.
 
+> ### `/career <driver>`
+
+Driver information and bio including total wins, poles, championships, teams driven, years active.
+
 ## Stats
 
 Driver and session data.
@@ -208,3 +212,19 @@ Data is based on quick laps with a threshold of 105%. This means that some compo
 [<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyreperf-2023-12.png" width=400>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_tyreperf-2023-12.png)
 
 &nbsp;
+
+## Admin and Info
+
+> ### `/info`
+
+Bot status information including API connection health and latency.
+
+> ### `/admin disable-cache [minutes]`
+
+Owner-restricted. 
+
+Temporarily bypass the bot cache for X minutes (default 5). This should rarely be neccessary, the cache is configured such that frequently changing data is refreshed more often. The cache will be automatically re-enabled after the timeout. 
+
+> ### `/admin stop`
+
+Owner-restricted. Shuts down the bot. 
