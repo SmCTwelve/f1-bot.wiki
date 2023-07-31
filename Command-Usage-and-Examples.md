@@ -221,7 +221,7 @@ Bot status information including API connection health and latency.
 
 > ### `/admin disable-cache [minutes]`
 
-Owner-restricted. 
+Admin-restricted. 
 
 Temporarily bypass the bot cache for X minutes (default 5). This should rarely be neccessary, the cache is configured such that frequently changing data is refreshed more often. The cache will be automatically re-enabled after the timeout. 
 
