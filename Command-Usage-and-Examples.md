@@ -186,12 +186,28 @@ View a pie chart showing distribution of tyre compounds in the session.
 
 &nbsp;
 
-> ### `/plot gap <driver1> <driver2> [year] [round]`
+> ### `/plot lap-compare <driver1> <driver2> [year] [round]`
 
 Plot the lap time difference between two drivers accross all laps, excluding pitstops and slow laps.
 Both `first` and `second` must be provided as a driver surname, code or number.
 
 [<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_comparelaps-LECHAM-2023-12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_comparelaps-LECHAM-2023-12.png)
+
+&nbsp;
+
+> ### `/plot gap <driver1> <driver2> [year] [round] [session]`
+
+Plot the `driver1` delta to `driver2` over a single (fastest) lap in the session. 
+
+[<img src="https://i.imgur.com/upLPmJZ.png" width=500>](https://i.imgur.com/upLPmJZ.png)
+
+&nbsp;
+
+> ### `/plot avg-lap-delta [year] [round]`
+
+View lap time difference for each driver to the overall session average time.
+
+[<img src="https://i.imgur.com/paKdmlc.png" height=300>](https://i.imgur.com/paKdmlc.png)
 
 &nbsp;
 
