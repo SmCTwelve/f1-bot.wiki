@@ -14,6 +14,8 @@ Some commands take parameters to refine the results, such as to filter to a spec
 
 - **`session`**: Choose an option from the Discord menu. For Sprint Weekends before 2023, "Sprint Shootout" is the equivalent of "Sprint Qualifying".
 
+- **`lap`**: Lap number; omit this option to use fastest lap instead. 
+
 E.g.
 
 `/results` - defaults to latest race results
@@ -150,19 +152,21 @@ A circuit outline mapped to the driver speed over the lap. Driver is _required_.
 
 &nbsp;
 
-> ### `/plot track-sectors <first> <second> [year] [round] [session]`
+> ### `/plot track-sectors <first> <second> [year] [round] [session] [lap]`
 
 Compare minisector times between two drivers plotted on track.
 
-Times are currently taken from each drivers' fastest lap so may not be particularly useful if the drivers were on different compounds.
+Use the `lap` option to filter to a specific lap, or leave omitted to use the fastest lap (default). 
 
 [<img src="https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_trksectors_2023_12.png" height=300>](https://raw.githubusercontent.com/SmCTwelve/f1-bot/d756fc5305a81d2d3c2616647169124479f0a10e/assets/docs/examples/plt_trksectors_2023_12.png)
 
 &nbsp;
 
-> ### `/plot telemetry <driver1> [driver2] [year] [round] [session]`
+> ### `/plot telemetry <driver1> [driver2] [year] [round] [session] [lap]`
 
-View telemetry graphs for Speed, Throttle, Brake, Gears, RPM and DRS for up to 2 drivers on their fastest lap.
+View telemetry graphs for Speed, Throttle, Brake, Gears, RPM and DRS for up to 2 drivers.
+
+Use the `lap` option to filter to a specific lap, or leave omitted to use the fastest lap (default). 
 
 At least 1 driver is required.
 
@@ -195,9 +199,11 @@ Both `first` and `second` must be provided as a driver surname, code or number.
 
 &nbsp;
 
-> ### `/plot gap <driver1> <driver2> [year] [round] [session]`
+> ### `/plot gap <driver1> <driver2> [year] [round] [session] [lap]`
 
-Plot the `driver1` delta to `driver2` over a single (fastest) lap in the session. 
+Plot the `driver1` delta to `driver2` over a single lap in the session. 
+
+Use the `lap` option to filter to a specific lap, or leave omitted to use the fastest lap (default). 
 
 [<img src="https://i.imgur.com/upLPmJZ.png" width=500>](https://i.imgur.com/upLPmJZ.png)
 
